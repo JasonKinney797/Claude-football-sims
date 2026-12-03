@@ -9,7 +9,12 @@
 | Fact | |
 |---|---|
 | **KVC Osta Meerbeke** (real) | Three pitches: **A** for the first team; **B** (in the middle) for the reserves and U14–U19; **C** (left of the clubhouse) for U9–U13. Since 2024-25 the board has funding to make pitch A synthetic, finished around 2027-28 |
-| **KVK Ninove** | See the Uplayer Rulebook: Uplayer co-coaching, all age groups in Interprovinciaal, training Monday, Wednesday and Friday |
+| **KVK Ninove** | **Ground: De Kloppers (Meerbeke)**; training **Monday, Wednesday and Friday** (real schedule); the city's synthetic pitch at Pollare (AGB Ninove) is available to Ninove clubs. **In universes with Uplayer**, see the Uplayer Rulebook (co-coaching, all age groups in Interprovinciaal). **In every universe:** |
+| ↳ **Philosophy** | **Written and trained, with or without Uplayer** (Uplayer took it over from Ninove): **4-3-3 tiki-taka in possession** (a CAM and two CMs), **4-4-2 high press** out of possession |
+| ↳ **Training** | The **pillar split 4:3:2:1** (tactical, technical, physical, mental), every session ending in a scrim in the system. **In the models:** written philosophy **+0.02**, structured sessions **+0.02**, three sessions a week **+0.01**, synthetic pitch **+0.01**; teaching method **1.35**; **press 0.75** (high-press identity, above the IP default of 0.6) |
+| ↳ **Elite tournaments** | **Every holiday season Ninove is invited to Elite-level tournaments in Flanders**, typically **2–3 a season**, with Elite academies (e.g. Club Brugge, Antwerp, Anderlecht, Gent) and the strongest IP clubs (e.g. KVK Tienen, Hoogstraten VV, FCV Dender). Real example: a spring tournament in Ghent with exactly that field. **In the scouting model these count as matches the Elite clubs saw from up close** |
+| ↳ **Feeder club** | **About 56 Ninove players who were at the club between U9 and U14 in 2016–2020 later played for an Elite-licensed academy** (counting every player who reached an Elite club at any point). Elite academies watch Ninove more than an average IP club, so **its IP teams are rebuilt every year** as their best players leave |
+| ↳ **Contact** | **A dedicated email team** answers enquiries as fast as possible and keeps in touch with families |
 | **The Voetbal Vlaanderen app** | In the VV Youth Rulebook v1.6, Chapter 12. Open to everyone. **Similar national youth-football apps exist in France, England, Spain and Germany** |
 
 ## 2. Europe (UEFA Youth Framework universes)
