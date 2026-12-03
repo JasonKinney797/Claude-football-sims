@@ -127,9 +127,15 @@ Each team has **U** (understanding of its system, 0–100) and **C** (cohesion, 
 
 ### 2.3 Goals
 
-> **λ = 1.35 × exp(1.625 × tanh(strength gap / 25)) + 0.12 at home**
+> **λ = 1.35 × exp(1.625 × tanh(strength gap / 25)) + 0.12 at home + star term**
 
 Goals are **Poisson(λ)** for each side. A team's own understanding also lowers the opponent's λ by × (1 − 0.15 U / 100).
+
+**Star term** *(added after Random Ceiling Season Eight)*: a team's average dilutes one dominant player to 1/8 or 1/11 of its strength, but in real football he creates chances on his own. Every **attacking player** (winger, striker, attacking or central midfielder) adds to his team's λ:
+
+> **+ 0.06 × max(0, his level − the opponent's level) × his share of the minutes**
+
+Goals from the star term are scored by that player (70%) or assisted by him (30%).
 
 ### 2.4 Opponents
 
@@ -161,7 +167,27 @@ Each opponent gets its base ± about 2.6 (rolled once a season) and grows throug
 
 ### 2.6 Goals and assists
 
-Each goal is attributed to a scorer weighted by **level² × minutes share**, and in 55% of goals to an assister weighted the same way (midfielders' assist weight × 1.3; a perfect CM × 1.5).
+Each remaining goal is attributed to a scorer weighted by:
+
+> **weight = minutes share × position × e^((his level − the opponent's level) / 4)**
+
+| Position factor | |
+|---|---|
+| Striker, winger, attacking midfielder | 1.3 |
+| Central midfielder | 1.0 |
+| Full-back, centre-back | 0.6 |
+
+In **60% of goals** an assister is drawn from the other players with the same weights (midfielders' assist weight × 1.3; a perfect CM × 1.5).
+
+**Why exponential, not level²:** level² gave a player 8 points above his teammates only about 1.6× an average teammate's share, so a dominant player was capped at about 0.3–0.5 goal contributions a match whatever the gap to the league. **Calibration targets** (star term included):
+
+| His level against the opponent | Goals + assists per match |
+|---|---|
+| Equal | about 0.3–0.4 (a normal winger) |
+| +6 to +9 (an IP-level boy in Gewestelijk) | about 1.0–1.5 |
+| +12 or more | about 2 |
+
+*Reference: a real golden-generation central midfielder of the user's cohort had 23 goals and 18 assists in one youth season.*
 
 ---
 
