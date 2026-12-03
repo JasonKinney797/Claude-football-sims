@@ -177,6 +177,8 @@ Each remaining goal is attributed to a scorer weighted by:
 | Central midfielder | 1.0 |
 | Full-back, centre-back | 0.6 |
 
+**Cap:** in the weight, the gap **(his level − the opponent's level) counts for at most +12**. Above that, his share of the team's other goals stays at about 75%, so his teammates still score and he still assists. **The star term isn't capped**: a bigger gap still means more goals of his own. *(Closes the edge case where a perfect or far-superior player took almost every goal and almost no assists, which contradicts a perfect player building the play around his teammates, `04_Perfect_Players.md` §1.)*
+
 In **60% of goals** an assister is drawn from the other players with the same weights (midfielders' assist weight × 1.3; a perfect CM × 1.5).
 
 **Why exponential, not level²:** level² gave a player 8 points above his teammates only about 1.6× an average teammate's share, so a dominant player was capped at about 0.3–0.5 goal contributions a match whatever the gap to the league. **Calibration targets** (star term included):
@@ -185,7 +187,9 @@ In **60% of goals** an assister is drawn from the other players with the same we
 |---|---|
 | Equal | about 0.3–0.4 (a normal winger) |
 | +6 to +9 (an IP-level boy in Gewestelijk) | about 1.0–1.5 |
-| +12 or more | about 2 |
+| +12 | about 2 |
+| A perfect attacker against Gewestelijk youth (+60 or more) | about 4–5 |
+| A perfect attacker against an Elite academy (+25 to +35) | about 2–3 |
 
 *Reference: a real golden-generation central midfielder of the user's cohort had 23 goals and 18 assists in one youth season.*
 
