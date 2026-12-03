@@ -30,6 +30,7 @@
 | **League match, ordinary** | **RBVA** |
 | **League match, decisive** | **The club** |
 | League play-offs (provincial, IP, Gewestelijk) | **The club** (always decisive) |
+| **Friendly tournament** (e.g. a holiday tournament) | **RBVA**, unless it's a **dead week** (§II.2), when it goes to **the club** *(added after v1.2)* |
 
 ### II.1 What counts as decisive
 
