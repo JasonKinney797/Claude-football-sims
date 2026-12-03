@@ -27,7 +27,7 @@ Read these in order before setting up or continuing any football sim:
 | [`structure/uefa/annexes/`](structure/uefa/annexes/) | Country annexes: **DEU**, **ESP**, **FRA** (v1.0) |
 | [`structure/england/England_Youth_Rulebook_v1.0.md`](structure/england/England_Youth_Rulebook_v1.0.md) | The England youth structure (merged into the UEFA Framework) |
 | [`structure/rbva/RBVA_Rulebook.md`](structure/rbva/RBVA_Rulebook.md) | The RBVA rulebook (consolidated edition). Amended: Art. 10 (5–9 matches a month), Art. 43 (no fee below 1B unless a 1A/1B affiliate) |
-| [`structure/rbva/RBVA_Universe_Merged_Annex_v1.1.md`](structure/rbva/RBVA_Universe_Merged_Annex_v1.1.md) | How RBVA fits the youth structure and the UEFA Framework; the scouting model; the development model with the catch-up rule. **The rulebook takes precedence** |
+| [`structure/rbva/RBVA_Universe_Merged_Annex_v1.2.md`](structure/rbva/RBVA_Universe_Merged_Annex_v1.2.md) | How RBVA fits the youth structure and the UEFA Framework; the scouting model; the development model with the catch-up rule; **the split-schedule match model and the dead-week rule** (v1.2). **The rulebook takes precedence** |
 | [`structure/basketball/US_Basketball_Club_System_Rulebook.md`](structure/basketball/US_Basketball_Club_System_Rulebook.md) | The American Basketball Club System (not football). Announced 2022/23, full system from 2026/27 |
 | [`structure/basketball/US_Basketball_Structuring_2022-2026.md`](structure/basketball/US_Basketball_Structuring_2022-2026.md) | The rolled structuring from the announcement to 1 July 2026: G League, AAND, academy grades, the first youth season, university clubs, California tier 4. Script in [`structure/basketball/scripts/`](structure/basketball/scripts/) |
 

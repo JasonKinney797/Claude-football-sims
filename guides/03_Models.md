@@ -54,7 +54,7 @@ The **curve step** for a season is the difference between the curve at his age a
 | Overload (long daily commute, too many matches) | −0.05 |
 | **Overall cap** | **1.35×** (only a godly intervention exceeds it) |
 
-**Split schedules** (e.g. RBVA and a club): the environment is weighted by weeks.
+**Split schedules** (e.g. RBVA and a club): the environment is weighted by weeks. **Which RBVA weeks actually have a match for the player, the matchday squad and the dead-week rule** are in `structure/rbva/RBVA_Universe_Merged_Annex_v1.2.md` (§II.2, §VI.3).
 
 ### 1.4 The catch-up rule (late maturers only)
 
@@ -173,7 +173,7 @@ Each goal is attributed to a scorer weighted by **level² × minutes share**, an
 - **What they saw** counts double when the player beat them, kept a clean sheet against them or scored against them.
 - **The answer** (stay/leave) is rolled from the family's situation, the level offered and the distance (a long commute or moving away weighs against).
 
-**RBVA's own scouting** (four-point scale, Trial, the read formula with readability) is in `structure/rbva/RBVA_Universe_Merged_Annex_v1.1.md`.
+**RBVA's own scouting** (four-point scale, Trial, the read formula with readability) is in `structure/rbva/RBVA_Universe_Merged_Annex_v1.2.md`.
 
 ---
 
