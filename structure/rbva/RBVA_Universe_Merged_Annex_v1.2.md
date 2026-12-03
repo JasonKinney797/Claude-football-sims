@@ -1,5 +1,7 @@
-# RBVA Universe · Merged Annex v1.1
+# RBVA Universe · Merged Annex v1.2
 ### How the RBVA Rulebook fits the Voetbal Vlaanderen Youth Rulebook v1.6 and the UEFA Youth Framework v1.4, and the models used to simulate it
+
+*v1.2 adds **II.2, the dead-week rule** (a split player RBVA doesn't use that week plays his club's league match) and **VI.3, the split-schedule match model** (single matches, cycle phases, matchday squads).*
 
 *The **RBVA Rulebook** (`structure/rbva/RBVA_Rulebook.md`) is the source of every RBVA rule. **Where this annex and the rulebook differ, the rulebook applies.** This annex only covers what the rulebook doesn't: how RBVA sits next to the club structure, and the simulation models.*
 
@@ -38,6 +40,21 @@ A league match is decisive when, **on the Monday of that week**, the result can 
 
 Clubs can't declare a match decisive themselves. **The Voetbal Vlaanderen app flags it on Monday from the table**, and RBVA releases the player automatically. A match flagged on Monday stays decisive even if other results that weekend settle the question before kick-off.
 
+### II.2 The dead week *(new in v1.2)*
+
+**If RBVA doesn't use a split player in his RBVA week, his club gets him for its league match that weekend.** "Doesn't use" means either:
+- **his RBVA team has no match that week** (Monday to Sunday), or
+- **he isn't in the matchday squad** for any of its matches that week.
+
+| | Rule |
+|---|---|
+| **Deadline** | RBVA publishes its matchday squads by **Thursday 18:00**. A player not in any squad by then is released automatically, and the app shows it to the club |
+| **Squad changes after Thursday** | A player **added** after Thursday 18:00 stays released: the club keeps him. A player **dropped** after Thursday 18:00 is **not** released, so a late drop can't make a player available to both sides |
+| **An RBVA match earlier in the week** | If he played or was in the squad for an RBVA match on the Monday to Thursday, he **was used** that week. The club doesn't get him for the weekend |
+| **Which club matches** | **League matches only.** Cup and UEFA youth competition matches already go to the club (Part II) |
+| **Full-time players** | Not affected: they have no club week to fall back on |
+
+---
 ---
 
 ## Part III. Fees
@@ -157,8 +174,57 @@ A boy whose current level is well below the D line can only be logged if **r × 
 |---|---|
 | **Training level** | **A and B tiers: about La Masia level. C and D tiers: about Anderlecht level** |
 | **Development rate** | **A/B: 1.20× base. C/D: about 1.15×.** On a split schedule the rate is weighted by weeks |
-| **Match frequency** | 5 to 9 a month per team (Art. 10). A split player plays them in his RBVA weeks |
+| **Match frequency** | **5 to 9 single matches a month per team** (Art. 10). **Never tournaments.** Who plays them is set by VI.3 |
 
 ### VI.2 Development, catch-up and Uplayer
 
 The development model (rates, curve, catch-up rule, ageing) and the Uplayer bonus are in **`guides/03_Models.md`**; Uplayer itself is in **`uplayer/Uplayer_Rulebook.md`**.
+
+### VI.3 The split-schedule match model *(new in v1.2)*
+
+**The problem it solves:** players on different split schedules share an RBVA team, and the team plays 5–9 single matches a month. **Being in your RBVA week does not mean you play a match that week.**
+
+**1. Fixtures**
+
+| | |
+|---|---|
+| **Per team** | **5–9 single matches a month**, rolled at the start of each month |
+| **Spread** | Each match gets a date: home at Grimbergen or a single away match abroad (international opponents, except the season opener). **Dates fall unevenly:** roll each match into one of the month's weeks at random, so some weeks have none and others two or more |
+| **Away abroad** | One trip per match: travel the day before, play, travel back. **The school days fall under the topsportstatuut** (Art. 36) |
+| **Never** | Tournaments, or several matches bundled into one trip |
+
+**2. Cycle phases**
+
+| | |
+|---|---|
+| **Phase** | A split schedule repeats in a cycle (1/1 = 2 weeks, 2/1 = 3, 1/2 = 3, 2/2 = 4). **The phase is the week the cycle starts on.** It decides exactly which weeks are his RBVA weeks |
+| **Who sets it** | **RBVA**, to balance the tier: as far as possible, every week has enough players in every position |
+| **In a sim** | Roll the protagonist's phase once when he joins, and again when he changes schedule. It stays fixed for the three-month lock (Art. 31) |
+
+**3. The pool and the matchday squad**
+
+| | |
+|---|---|
+| **Pool for a match** | Every full-timer in the team, plus every split player whose RBVA week it is |
+| **Matchday squad** | **12** for 8v8 (U12–U13), **18** for 11v11 (U14 up), picked by the coach from the pool |
+| **Selection** | The squad goes to the players highest on the **Promotion Index**, by position, with some rotation. A player's chance of selection in a given match: **P = 0.5 + (index − tier line) / 6 + 0.15**, between **0.10 and 0.95**. When the pool is smaller than the squad size, everyone available is selected |
+| **Minutes** | The playing-time rule (at least half a match) applies to the **selected squad**. A starter can play the full match |
+
+**4. Every RBVA week has one outcome**
+
+| Outcome | What happens |
+|---|---|
+| **Played** | In the squad and on the pitch |
+| **In the squad** | Selected, but on the bench all match (rare, because of the playing-time rule: only when more than the squad's half-match places are used) |
+| **Not selected** | No squad place that week, so **released to the club** (II.2) |
+| **No match** | No RBVA match that week, so **released to the club** (II.2) |
+
+**Season files list these four counts** for the protagonist's RBVA weeks.
+
+**5. Team understanding and cohesion**
+
+A team whose line-up keeps changing learns its system more slowly. **RBVA's monthly understanding gain (`guides/03_Models.md` §2.2) is multiplied by (0.7 + 0.3 × continuity)**, where continuity is the average share of a matchday squad that was also in the previous one.
+
+**6. Development**
+
+Unchanged: the rate is weighted by **weeks** (RBVA weeks at the RBVA rate, club weeks at the club rate, per §VI.1). **A dead week counts as an RBVA week for training**: he still trains at RBVA that week. The club match is a match, not a change of environment.
