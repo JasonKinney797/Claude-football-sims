@@ -189,6 +189,15 @@ In **60% of goals** an assister is drawn from the other players with the same we
 
 *Reference: a real golden-generation central midfielder of the user's cohort had 23 goals and 18 assists in one youth season.*
 
+**Senior calibration** *(from Random Ceiling Season Twelve; seasons already played are not changed)*: the values above are for **youth football**. In **senior first-team football** (club and international) the same gap means less, so:
+
+| | Youth | Senior |
+|---|---|---|
+| Star term | 0.06 × gap × minutes share | **0.02** × gap × minutes share |
+| Share weight | e^(min(gap, 12) / 4) | e^(min(gap, 12) / **8**) |
+
+Senior targets: an 86-rated winger in Serie A ≈ 0.8 goal contributions per 90; an 89 in the Premier League ≈ 1.0.
+
 ---
 
 ## 3. Scouting and approaches (clubs)
