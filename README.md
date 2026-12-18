@@ -18,6 +18,12 @@ Read these in order before setting up or continuing any football sim:
 
 **The rulebooks are the source of truth.** Where a guide and a rulebook differ, the rulebook wins.
 
+## Examples
+
+| File | What it shows |
+|---|---|
+| [`examples/`](examples/) | Finished season files from earlier campaigns, as a model for new ones. First: **a perfect striker's season** (U11 Provinciaal), with notes on which guide rule each section shows |
+
 ## Structure files (current versions)
 
 | File | What it covers |
