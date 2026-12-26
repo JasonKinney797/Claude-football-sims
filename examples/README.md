@@ -24,7 +24,7 @@
 | **The output adapts** when opponents change their approach (`04` §2) | §2.2 and §6: double-marked after reading his app profile, he drops as a false nine; fewer goals, more assists |
 | **Perfect-player check on every defeat** (`04` §2, coach row, applied to the player) | §3.2 and §5.2: each defeat explained by teammates' execution, never by the guarantee failing |
 | **He knows his teammates' potentials** but characters never say numbers (`04` §1, `01` §4) | §2.1: "Rayan's view (no numbers)" |
-| **Full tables, all matches, distances** (`01` §3.1 row 4) | §3.1, §3.3 |
+| **Full tables, all matches, distances** (`01` §3.1 row 3) | §3.1, §3.3 |
 | **Play-offs and a rulebook cap applied to the result** | §4: provincial play-offs, then the A43 ranking by points per match |
 | **Physical development only** for a perfect player (`04` §1, `03` §1.5) | §7 |
 | **Social reach by rolls**, looks included, nothing viral by default (`02`) | §8: one take post at 104,935; no viral clip of his own |

@@ -56,8 +56,8 @@
 |---|---|---|
 | 1 | **Research notes** | The real federation rules for that age group and level (format, match length, playing-time rule, tables, promotion), calendars (dates, breaks, Easter/Whitsun), and all relevant real club and world details **down to small human details** (pitches, training days, venues). Thorough research every season |
 | 2 | **Summer** | Arrivals and departures, staff and licences, pre-season tournaments |
-| 3 | **The protagonist's season** | Minutes, stats, development (narrator's level), height, programme work; a short perspective paragraph |
-| 4 | **Results** | Summary, **full tables**, **all matches**, derbies |
+| 3 | **Results** | Summary, **full tables**, **all matches**, derbies |
+| 4 | **The protagonist's season** | Minutes, stats, development (narrator's level), height, programme work; a short perspective paragraph |
 | 5 | **Cups, play-offs, Europe** | Every round, every score |
 | 6 | **Scouting and approaches** | Who watched, what they saw, who asked, answers |
 | 7 | **The social side** | Followers, views, posts, fan edits, press |
@@ -66,6 +66,8 @@
 | 10 | **Decisions** | The user's open decisions, with options and what each changes; then *"My decisions this season: …"* |
 | 11 | **Where things stand** | One table: protagonist, team levels next season, Europe, next step |
 | — | **Appendix: simulation log** | Every roll: inputs → outcome |
+
+**The league comes before the player's numbers.** The reader sees the matches and tables first, then what the protagonist did in them.
 
 **Stories:** now and then, a three-paragraph story tied to a real roll (a match, an offer, a moment). Never invented events.
 
