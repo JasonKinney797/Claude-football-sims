@@ -231,7 +231,7 @@ Every Sunday at Pollare. **His last year in the U9–U11 band**: from September 
 | | |
 |---|---|
 | **Matches without a goal or an assist** | **0** |
-| **Matches without a goal** | 6, assists in all of them |
+| **Matches without a goal** | 7, assists in all of them |
 | **Osta's league goals he scored or assisted** | **90 of 110 (82%)** |
 | **What the app shows** (league and play-offs) | *2028-29 · KVC Osta Meerbeke U11 A · Provinciaal · 1st · 30 matches · 56 goals · 46 assists* |
 

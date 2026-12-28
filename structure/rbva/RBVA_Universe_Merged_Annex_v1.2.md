@@ -16,7 +16,7 @@
 | **Europe** | RBVA players reach the Youth Champions, Europa and Conference Leagues **only through their registered club** |
 | **Uplayer** | **Development only.** No Competitive, Pro or Pro+ in RBVA universes. RBVA does the international matches |
 | **VV app** | **Shows club matches only.** RBVA matches, stats and minutes are not on a player's profile. RBVA's own streams (Art. 12) stay public |
-| **International transfers** | **UEFA Framework rule: from age 13**, for every UEFA association (instead of RBVA Part XI's "any age"). RBVA's fees (Arts. 38, 40, 41) apply on top |
+| **International transfers** | **UEFA Framework rule: from age 13**, for every UEFA association (as RBVA Part XI). RBVA's fees (Arts. 38, 40, 41) apply on top |
 | **Opponents** | International only (Art. 9), **except the season opener** |
 
 ---

@@ -578,7 +578,7 @@ Already Framework-compliant: birth-year cohorts (Art. 25), 1 July–30 June seas
 The US enters the **2030/31** continental season, from the **2029/30** national tables, under the Framework's cohort principle, like every association.
 
 **Article 79. The association ranking**
-1. The US takes a place in the Framework's association ranking, which runs **1 to 55** from 2030/31.
+1. The US takes a place in the Framework's association ranking, which runs **1 to 55** from 2030/31. The champions ranked **54th and 55th** play a preliminary tie for the last place in YCL qualifying round 1 (Framework Art. 11.5).
 2. **Launch period (2030/31–2034/35):** the US has no senior UEFA ranking. Its **senior share is fixed at position 18**. Its **youth share** is earned like everyone else's (Framework Art. 11.7).
 3. **From 2035/36** the US is ranked on its youth results only, like everyone else.
 

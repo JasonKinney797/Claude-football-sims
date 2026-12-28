@@ -22,7 +22,7 @@
 ### Article 1.2: Annexes in this version
 | Annex | Status |
 |---|---|
-| **Annex BEL** | **Voetbal Vlaanderen Youth Rulebook v1.5**, in force, plus the FFA's equivalent rules for the francophone wing |
+| **Annex BEL** | **Voetbal Vlaanderen Youth Rulebook v1.6**, in force, plus the FFA's equivalent rules for the francophone wing |
 | **Annex ENG** | **England Youth Rulebook v1.1**, printed in full at the end of this rulebook |
 | **Annex FRA** | **Annex FRA v1.0**, in its own document (UEFA_Youth_Framework_Annex_FRA_v1.0) |
 | **Annex ESP** | **Annex ESP v1.0**, in its own document (UEFA_Youth_Framework_Annex_ESP_v1.0) |
@@ -79,7 +79,7 @@ Every association runs a **national Elite level for every age group from U13** t
 2. An annex may **rename** the levels (Belgium: Interprovinciaal, Provinciaal, Gewestelijk) but keeps their **rank**.
 
 ### Article 3.3: Reaching Elite: on the pitch
-1. **Default for every association:** Elite is reached **on the pitch**, as in Annex BEL v1.5. The licence is a condition for playing Elite, not a way in, and becoming professional gives no Elite place.
+1. **Default for every association:** Elite is reached **on the pitch**, as in Annex BEL v1.6. The licence is a condition for playing Elite, not a way in, and becoming professional gives no Elite place.
 2. **Exception: Annex ENG** keeps the **licence track** of England v1.0: licensed academies play the Academy Leagues, everyone else plays the grassroots pyramid, and there is no promotion between the two (Annex ENG Art. 1.4 and 5.7).
 3. **Band D** has no promotion into Elite, since it has one national league.
 
@@ -151,7 +151,7 @@ Elite 1 and Elite 2 national; three levels below Elite (the Belgian model).
 
 | Association | Professional divisions (senior) | Elite 1 | Elite 2 (target) |
 |---|---|---|---|
-| **Belgium** | Jupiler Pro League, Challenger Pro League | 16 | 16 (**Annex BEL v1.5**) |
+| **Belgium** | Jupiler Pro League, Challenger Pro League | 16 | 16 (**Annex BEL v1.6**) |
 | **Netherlands** | Eredivisie, Eerste Divisie | 18 | 18 |
 | **Portugal** | Liga Portugal, Liga Portugal 2 | 18 | 18 |
 | **Poland** | Ekstraklasa, I liga | 18 | 18 |
@@ -334,7 +334,7 @@ These competitions exist for **the travel and the prestige for the 90%+ of acade
 ## Chapter 11: Access
 
 ### Article 11.1: The ranking
-1. Places are shared out by the **association ranking** (Article 11.6), positions **1 to 54**.
+1. Places are shared out by the **association ranking** (Article 11.7), positions **1 to 54**, or **1 to 55** when the United States takes part under Annex USA (`structure/usa/American_Soccer_Club_System_Rulebook.md`, Part XV).
 2. **Liechtenstein** has no position: its clubs play and qualify through **Switzerland** (Framework Chapter 7). The same goes for every club in Framework Article 7.2.
 
 ### Article 11.2: Access list (the same for every age group)
@@ -348,7 +348,9 @@ These competitions exist for **the travel and the prestige for the 90%+ of acade
 | **13–24** | **Champion**: YCL qualifying round 2 | **Cup winner**: YEL qualifying | **League 2nd**: YECL qualifying round 1 | 3 |
 | **25–32** | **Champion**: YCL qualifying round 2 | — | **League 2nd**: YECL qualifying round 1 | 2 |
 | **33–34** | **Champion**: YCL qualifying round 2 | — | — | 1 |
-| **35–54** | **Champion**: YCL qualifying round 1 | — | — | 1 |
+| **35–53** | **Champion**: YCL qualifying round 1 | — | — | 1 |
+| **54** | **Champion**: YCL qualifying round 1, or **the preliminary tie** when there are 55 positions | — | — | 1 |
+| **55** (only with Annex USA) | **Champion**: **the preliminary tie** | — | — | 1 |
 
 **Every national champion has a route into the Youth Champions League.** A champion knocked out in qualifying drops into the Youth Europa League or the Youth Conference League (Article 11.5).
 
@@ -376,10 +378,13 @@ These competitions exist for **the travel and the prestige for the 90%+ of acade
 
 | Round | Teams | Who | Winners | Losers go to |
 |---|---|---|---|---|
-| **QR1** | 20 | Champions ranked 35–54 | 10 to QR2 | **YECL QR1** |
+| **Preliminary tie** *(only with 55 positions)* | 2 | Champions ranked 54 and 55 | 1 to QR1 | **Out** |
+| **QR1** | 20 | Champions ranked 35–54 (with 55 positions: 35–53 + the preliminary tie's winner) | 10 to QR2 | **YECL QR1** |
 | **QR2** | 32 | 10 QR1 winners + champions ranked 13–34 | 16 to QR3 | **YECL QR2** |
 | **QR3** | 16 | QR2 winners | 8 to the play-off | **YEL qualifying** |
 | **Play-off** | 8 | QR3 winners | **4 to the YCL main phase** | **YEL main phase** |
+
+**The preliminary tie** *(F15, added after v1.4)*: one tie per age group, **two legs, home and away**, on the two match days before QR1 (Sundays for U13–U16, Tuesdays for U17–U19). It is a qualifying round for every other rule. Every later round keeps its size, so the count check in Article 11.6 is unchanged.
 
 **Youth Europa League:**
 
@@ -475,7 +480,7 @@ All qualifying rounds are **two legs, home and away**, on **Tuesdays** from late
 
 | Stage | When |
 |---|---|
-| Qualifying rounds | Sundays of **September and October** (YCL QR1 and YECL QR1 first, then QR2/YEL qualifying, then QR3, then the YCL play-off) |
+| Qualifying rounds | Sundays of **September and October**, with the preliminary tie (Art. 11.5) on the two Sundays before QR1 (YCL QR1 and YECL QR1 first, then QR2/YEL qualifying, then QR3, then the YCL play-off) |
 | **Festival week (group phase)** | **Week 44** (late October to early November, the autumn school holidays in many associations) |
 | Round of 16 | Two Sundays in **February** |
 | Quarter-finals | Two Sundays in **March** |
@@ -486,7 +491,7 @@ All qualifying rounds are **two legs, home and away**, on **Tuesdays** from late
 
 | Stage | When |
 |---|---|
-| Qualifying rounds | Tuesdays from **late August to late September** |
+| Qualifying rounds | Tuesdays from **late August to late September**, with the preliminary tie (Art. 11.5) on the two Tuesdays before QR1 |
 | League phase | **Six Tuesdays, October to mid-December** |
 | Knockout play-off | Two Tuesdays in **February** |
 | Round of 16 | Two Tuesdays in **March** |
@@ -656,6 +661,8 @@ The published result lists, for the top ten: **average points per eligible voter
 | F12 | Framework v1.4 | **Annex ESP v1.0** written in full: Band A, División de Honor of 20, Liga Nacional Norte/Sur, 11v11 from U13, Copa del Rey from U14, the five-senior-appearance rule |
 | F13 | Framework v1.4 | **International transfers of minors from 13 between UEFA associations** (Art. 8.4), replacing FIFA RSTP Art. 19 inside UEFA: schooling, housing and travel paid; a guardian chosen by the player, not working for the club, with housing, travel and language lessons paid; the return paid on release |
 | F14 | Framework v1.4 | **Annex DEU v1.0** written in full: Band A, Junioren-Bundesliga of 18, Nord/Süd Elite 2, five Regionalliga groups, 9v9 at U12–U13, DFB-Pokal der Junioren from U15 |
+| F15 | After v1.4 | **Preliminary tie between the champions ranked 54th and 55th** when the United States takes part (Annex USA); the winner enters YCL QR1, the loser is out (Art. 11.1, 11.2, 11.5, 14.1, 14.2) |
+| F16 | After v1.4 | **Annex BEL is now Voetbal Vlaanderen v1.6** (Art. 1.2, 3.3, 6.2) |
 
 ## Appendix B: research notes
 

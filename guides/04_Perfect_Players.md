@@ -14,6 +14,7 @@
 | **Team impact** | **Don't underestimate it** |
 | **Size** | A small or late-maturing perfect player isn't weak: perfect biomechanics largely neutralise size in duels |
 | **Off the pitch** | **Perfect only in football.** Outside football he decides like an ordinary kid his age (social media use depends on house rules, peers, etc.) |
+| **How the world sees him** | **Nobody in the world recognises or calls a player "perfect".** Much of what perfection does (positioning, organising, reading the game) can't be seen with the eye test, so scouts, coaches, opponents and fans credit ordinary explanations. "Perfect" is a narrator's word only |
 | **Development** | Physical only (`03_Models.md` §1.5) |
 | **Rank** | **Perfection has no rank.** Two perfect players are equals with different roles; when they face each other, **their guarantees cancel out** and the result depends on their teammates' execution |
 

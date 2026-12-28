@@ -1,6 +1,6 @@
 # Examples
 
-*The guides describe the theory. These files show it in practice: real season files from earlier campaigns, unchanged, so a new chat can see what a finished file looks like before writing one.*
+*The guides describe the theory. These files show it in practice: real season files from earlier campaigns, unchanged apart from corrected counting errors, so a new chat can see what a finished file looks like before writing one.*
 
 ---
 
@@ -39,5 +39,6 @@
 |---|---|
 | **Article numbers** | Written as *Article.item* (e.g. "Art. 4.7.6" = Article 4.7, item 6), matching rulebook v1.6 |
 | **The app (Chapter 12)** | In v1.6 the app is in force from 2030-31. This campaign used it from 2028-29 because the user introduced it earlier there. Follow the rulebook's dates in a new campaign unless the user says otherwise |
+| **Ratings** | Rayan's ratings (e.g. overall 43) predate the "perfect from the start" formula in `03` §1.5, which gives a much higher number. **Copy this file's format, not its ratings** |
 | **Section order** | Close to the standard order in `01` §3.1, with Uplayer and the season's numbers as their own sections. The standard order is the one to follow |
 | **Universe** | Every person in it (Rayan, his family, teammates, coaches, @wonderkids.be) belongs to that campaign only and must not appear in another |
