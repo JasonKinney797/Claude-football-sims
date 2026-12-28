@@ -93,7 +93,7 @@ Catch-up only closes the gap, never lifts a player above his curve, and doesn't 
 
 ### 2.1 Line-up and team strength
 
-- **Line-up:** the best available players by **level + 0.25 × (tactical intelligence − the age norm)**, one goalkeeper plus the format's outfield number (5v5 → 4, 8v8 → 7, 11v11 → 10). The playing-time rule (half a match each) is applied over the squad.
+- **Line-up:** the best available players by **level + 0.25 × (tactical intelligence − the age norm)**, one goalkeeper plus the format's outfield number (5v5 → 4, 8v8 → 7, 11v11 → 10). The playing-time rule (half a match each) is applied over the squad in **domestic** matches only.
 - **Team strength:** average level of the line-up **+ coach effect + tactical modifier**:
 
 > **strength = line-up average + (tactical rating − 50) / 10 × 0.7 + tactical modifier**
@@ -237,6 +237,6 @@ Senior targets: an 86-rated winger in Serie A ≈ 0.8 goal contributions per 90;
 | | |
 |---|---|
 | **Senior football** | Champions, promotions, relegations, the Champions League, the Euros and World Cups: weighted rolls every season, by the clubs' and nations' real standing, then carried forward |
-| **National teams** | Youth and senior selection rolled on level, minutes and caps |
+| **National teams** | Senior selection rolled on level, minutes and caps. **Youth (U13–U19)**: selection and national-team strength as in the UEFA Framework, Chapter 23. Youth EUROs and Youth World Cups are rolled in their years for every age group, not only the protagonist's |
 | **Awards** | Ballon d'Or and other awards: a score from level, trophies (Champions League, league, international tournament) and output, against about 30 rolled rivals |
 | **Supporting cast** | Same development model, same approach and transfer rolls |

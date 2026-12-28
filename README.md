@@ -28,8 +28,8 @@ Read these in order before setting up or continuing any football sim:
 
 | File | What it covers |
 |---|---|
-| [`structure/belgium/Voetbal_Vlaanderen_Youth_Rulebook_v1.6.md`](structure/belgium/Voetbal_Vlaanderen_Youth_Rulebook_v1.6.md) | The Belgian youth structure: levels (Gewestelijk to Elite 1), formats, promotion, Youth Beker, licences, the VV app |
-| [`structure/uefa/UEFA_Youth_Framework_Rulebook_v1.4.md`](structure/uefa/UEFA_Youth_Framework_Rulebook_v1.4.md) | The youth structure across all 55 UEFA nations, the Youth Champions/Europa/Conference Leagues, international transfers |
+| [`structure/belgium/Voetbal_Vlaanderen_Youth_Rulebook_v1.7.md`](structure/belgium/Voetbal_Vlaanderen_Youth_Rulebook_v1.7.md) | The Belgian youth structure: levels (Gewestelijk to Elite 1), formats, promotion, Youth Beker, licences, the VV app |
+| [`structure/uefa/UEFA_Youth_Framework_Rulebook_v1.5.md`](structure/uefa/UEFA_Youth_Framework_Rulebook_v1.5.md) | The youth structure across all 55 UEFA nations, the Youth Champions/Europa/Conference Leagues, international transfers, **youth national teams with the Youth EURO and Youth World Cup** |
 | [`structure/uefa/annexes/`](structure/uefa/annexes/) | Country annexes: **DEU**, **ESP**, **FRA** (v1.0) |
 | [`structure/england/England_Youth_Rulebook_v1.0.md`](structure/england/England_Youth_Rulebook_v1.0.md) | The England youth structure (merged into the UEFA Framework) |
 | [`structure/usa/American_Soccer_Club_System_Rulebook.md`](structure/usa/American_Soccer_Club_System_Rulebook.md) | The US football (soccer) structure: one senior pyramid MLS → USL Premier → Championship → League One → AAND → SD1–SD3 with promotion and relegation, women's pyramid, youth levels (MLS NEXT → USL Academy League → AAND Academy League → Youth SD1–SD3), high school and college pyramids, and **Annex USA** to the UEFA Youth Framework. Announced 2023/24, full system from 2026/27, in Europe from 2030/31 |

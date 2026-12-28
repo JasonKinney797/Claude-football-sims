@@ -4,7 +4,7 @@
 
 > One pyramid, from a county park to the MLS Cup. Every club in a published division. Every player's path visible. Men, women, boys and girls.
 
-*World-building rulebook for simulation campaigns. Real leagues, clubs and institutions are used; their adoption of these rules is fictional. Built in parallel with the American Basketball Club System, the Voetbal Vlaanderen youth rulebook (v1.6) and the UEFA Youth Framework (v1.4).*
+*World-building rulebook for simulation campaigns. Real leagues, clubs and institutions are used; their adoption of these rules is fictional. Built in parallel with the American Basketball Club System, the Voetbal Vlaanderen youth rulebook (v1.7) and the UEFA Youth Framework (v1.5).*
 
 ---
 
@@ -323,7 +323,7 @@ Youth league matches are played on **Saturdays and Sundays**. Continental matche
 4. The ban is funded by solidarity (Art. 72).
 
 **Article 38. Minimum playing time**
-From **U6 up to and including U13**, every player on the match sheet plays **at least half of the match**. It is a minimum, not a maximum: a player may play every minute.
+From **U6 up to and including U13**, every player on the match sheet plays **at least half of the match**. It is a minimum, not a maximum: a player may play every minute. It covers **domestic football only**, not UEFA youth competitions or national teams.
 
 **Article 39. Squad protection**
 During **the last five matchdays** of the season and the play-offs, no player may move **between two teams of the same club** in the same age group, in either direction.
@@ -620,7 +620,7 @@ The cup place goes to the **U.S. Youth Open Cup** winner of the cohort's previou
 4. No family pays for a player's continental trip.
 
 **Article 86. Youth national teams**
-US youth national teams stay in **CONCACAF**. UEFA youth national-team competitions are not open to the US.
+US youth national teams stay in **CONCACAF**. The **Youth EURO** is not open to the US. US youth national teams (U13–U19) play the **Youth World Cup**, every three years from 2032, and qualify through CONCACAF (Framework Art. 20.3). Clubs and schools release players under Framework Art. 19.4.
 
 **Article 87. Notes for simulation (world facts, not rules)**
 1. **"Soccer vs football":** European clubs, players, coaches and parents carry a fierce rivalry with US teams: trash talk in matches, in interviews and online. US teams give it back. Rolled per match; ordinary trash talk goes unpunished, and only abuse already banned under UEFA disciplinary rules is sanctioned.
