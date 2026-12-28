@@ -233,7 +233,7 @@ These are not RBVA rules, but they are in force in the RBVA timeline and shape h
 
 | Rule | Body | Content |
 |---|---|---|
-| **International transfers** | FIFA (amended) | International transfers are legal at any age if the signing club fully covers or provides housing and travel. Players under 18 must bring at least one legal guardian of their choice. |
+| **International transfers** | UEFA Youth Framework (Art. 8.4) | Between UEFA associations, allowed **from the player's 13th birthday**. The signing club pays schooling, housing and travel, and the player chooses a legal guardian who doesn't work for the club. For clubs outside UEFA, FIFA RSTP Article 19 applies (Framework Art. 8.3). |
 | **U11 tables and statistics** | Voetbal Vlaanderen (from 2028/29), RBFA for Wallonia (from 2030/31) | Official tables and statistics from U11 in Interprovincial, Elite 1 and Elite 2. |
 | **Topsportstatuut licence** | Flemish and Walloon ministries of education (from 2032/33) | A licence, independent of the six official topsport sports, available at any age to Elite or top-division players. **Normal licence:** leave school up to 2 hours early. **RBVA expanded licence:** leave at any time. |
 
@@ -252,7 +252,7 @@ These are not RBVA rules, but they are in force in the RBVA timeline and shape h
 | Voluntary departure | Fee status undefined | Tiered fee +50% after registered interest (Article 38) |
 | Interest register | Secret; framed publicly only as "so parents know how many are watching" | Fully public since the first case in February 2032 |
 | Visiting clubs | €1,000 per flying club | Articles 47–48 |
-| FIFA rule | International transfers from 13 | Any age (Part XI) |
+| International transfers | Any age, if the signing club covered housing and travel | From 13 between UEFA associations (Part XI) |
 | Match frequency | 2 to 4 matches per month | 5 to 9 matches per month (Article 10) |
 | Domestic transfers below 1B | €50,000 to the registered club and €50,000 to RBVA | No fee, unless the club is a sister or affiliate of a 1A/1B club (Article 43) |
 

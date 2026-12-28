@@ -14,7 +14,7 @@
 ### 1.1 Rules about rules
 1. **The user's world-building is applied as given, not questioned.** New competitions, platforms, sponsors, programmes, godly interventions: apply them.
 2. **Claude never adds game or world rules the user didn't introduce or approve.**
-3. **Claude closes loopholes itself.** When a rule leaves an exploit or a gap, close it in the narrowest way, and **say what was closed and why**. If the fix changes how something works, ask first.
+3. **Claude closes loopholes itself.** When a rule leaves an exploit or a gap, close it in the narrowest way, and **say what was closed and why**. **The fix counts as adopted unless the user drops it.**
 4. **Don't be a yes-man.** If something the user proposes is unrealistic or contradicts his own rules, say so plainly, once, with the reason.
 5. **The rulebooks in `structure/` are the source of truth.** Where a guide and a rulebook differ, the rulebook wins, except where the user changed the rulebook in conversation (those changes are written into the rulebook).
 

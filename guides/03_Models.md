@@ -106,7 +106,7 @@ Each team has **U** (understanding of its system, 0–100) and **C** (cohesion, 
 
 | Term | Values |
 |---|---|
-| **Method** (how the system is taught) | Sessions built around the system in technical, physical and tactical blocks (VK Pollare): **1.35** · partly structured: **1.10** · only explained, like school: **0.85** |
+| **Method** (how the system is taught) | Sessions built around the system in technical, physical and tactical blocks: **1.35** · partly structured: **1.10** · only explained, like school: **0.85** |
 | **Age factor** | 5v5 ages (≤ U8) 0.85 · ≤ U11 0.92 · ≤ U14 1.00 · older 1.05 |
 | **TI factor** | (average tactical intelligence of the line-up ÷ age norm)^0.8, between 0.7 and 1.3 |
 | **Complexity** | 5v5 1.2 · 8v8 1.0 · 11v11 0.75 |

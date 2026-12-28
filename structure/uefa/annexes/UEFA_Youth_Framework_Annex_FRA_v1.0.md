@@ -6,7 +6,7 @@
 | **Body** | **Fédération Française de Football (FFF)**, with its **13 metropolitan regional leagues**, their districts, and the overseas leagues |
 | **Band** | **A** (Framework Art. 6.1) |
 | **Professional divisions** | **Ligue 1 and Ligue 2** (Framework Art. 4.1). National and below are not professional |
-| **Model** | Annex BEL v1.5. Everything this annex doesn't change follows Annex BEL, then the Framework, then existing FFF rules (Framework Art. 8.3) |
+| **Model** | Annex BEL v1.6. Everything this annex doesn't change follows Annex BEL, then the Framework, then existing FFF rules (Framework Art. 8.3) |
 
 ---
 
