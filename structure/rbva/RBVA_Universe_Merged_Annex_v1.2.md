@@ -52,7 +52,7 @@ Clubs can't declare a match decisive themselves. **The Voetbal Vlaanderen app fl
 |---|---|
 | **Deadline** | RBVA publishes its matchday squads by **Thursday 18:00**. A player not in any squad by then is released automatically, and the app shows it to the club |
 | **Squad changes after Thursday** | A player **added** after Thursday 18:00 stays released: the club keeps him. A player **dropped** after Thursday 18:00 is **not** released, so a late drop can't make a player available to both sides |
-| **An RBVA match earlier in the week** | If he played or was in the squad for an RBVA match on the Monday to Thursday, he **was used** that week. The club doesn't get him for the weekend |
+| **An RBVA match earlier in the week** | If he **played** in an RBVA match on the Monday to Thursday, he **was used** that week and the club doesn't get him for the weekend. If he **sat on the bench all match**, he is released to the club for the weekend, unless he's in an RBVA squad for the weekend too *(changed after v1.2)* |
 | **Which club matches** | **League matches only.** Cup and UEFA youth competition matches already go to the club (Part II) |
 | **Full-time players** | Not affected: they have no club week to fall back on |
 
@@ -210,14 +210,14 @@ The development model (rates, curve, catch-up rule, ageing) and the Uplayer bonu
 | **Pool for a match** | Every full-timer in the team, plus every split player whose RBVA week it is |
 | **Matchday squad** | **12** for 8v8 (U12–U13), **18** for 11v11 (U14 up), picked by the coach from the pool |
 | **Selection** | The squad goes to the players highest on the **Promotion Index**, by position, with some rotation. A player's chance of selection in a given match: **P = 0.5 + (index − tier line) / 6 + 0.15**, between **0.10 and 0.95**. When the pool is smaller than the squad size, everyone available is selected |
-| **Minutes** | The playing-time rule (at least half a match) applies to the **selected squad**. A starter can play the full match |
+| **Minutes** | **Earned, at every age** *(changed after v1.2)*: the half-a-match rule doesn't apply at RBVA. The coach gives minutes on merit; a starter can play the full match, and a player in the squad may not play at all |
 
 **4. Every RBVA week has one outcome**
 
 | Outcome | What happens |
 |---|---|
 | **Played** | In the squad and on the pitch |
-| **In the squad** | Selected, but on the bench all match (rare, because of the playing-time rule: only when more than the squad's half-match places are used) |
+| **In the squad** | Selected, but on the bench all match. After a Monday-to-Thursday match he can still be released to the club for the weekend (II.2) |
 | **Not selected** | No squad place that week, so **released to the club** (II.2) |
 | **No match** | No RBVA match that week, so **released to the club** (II.2) |
 
