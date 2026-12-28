@@ -210,14 +210,14 @@ The development model (rates, curve, catch-up rule, ageing) and the Uplayer bonu
 | **Pool for a match** | Every full-timer in the team, plus every split player whose RBVA week it is |
 | **Matchday squad** | **12** for 8v8 (U12–U13), **18** for 11v11 (U14 up), picked by the coach from the pool |
 | **Selection** | The squad goes to the players highest on the **Promotion Index**, by position, with some rotation. A player's chance of selection in a given match: **P = 0.5 + (index − tier line) / 6 + 0.15**, between **0.10 and 0.95**. When the pool is smaller than the squad size, everyone available is selected |
-| **Minutes** | The playing-time rule (at least half a match) applies to the **selected squad**. A starter can play the full match |
+| **Minutes** | **The half-a-match rule doesn't apply: RBVA is a private academy, not a club.** The coach gives minutes on merit, by the Promotion Index. A starter can play the full match; a squad player can stay on the bench *(changed after v1.2)* |
 
 **4. Every RBVA week has one outcome**
 
 | Outcome | What happens |
 |---|---|
 | **Played** | In the squad and on the pitch |
-| **In the squad** | Selected, but on the bench all match (rare, because of the playing-time rule: only when more than the squad's half-match places are used) |
+| **In the squad** | Selected, but on the bench all match. **He counts as used** and isn't released to his club that weekend (II.2) *(changed after v1.2)* |
 | **Not selected** | No squad place that week, so **released to the club** (II.2) |
 | **No match** | No RBVA match that week, so **released to the club** (II.2) |
 

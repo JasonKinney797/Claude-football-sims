@@ -36,7 +36,7 @@
 
 | Rule | |
 |---|---|
-| **Playing time** | In **domestic** youth football up to U13, every player plays **at least half a match**. That's a minimum: a star or perfect player can play every full match. **It doesn't apply in UEFA youth competitions or national teams**, where minutes are earned. RBVA keeps its own squad rule (annex §VI.3) |
+| **Playing time** | In **domestic club** youth football up to U13, every player plays **at least half a match**. That's a minimum: a star or perfect player can play every full match. **It doesn't apply in UEFA youth competitions or national teams**, where minutes are earned, **or at RBVA**, which is a private academy and not a club (annex §VI.3) |
 | **No C teams** | Clubs field at most an A and a B team per age group |
 | **Gewestelijk tables** | Mostly small clubs' **first** teams, not B-team leagues. **Only real, existing clubs.** Full tables of 14 by default |
 | **Elite clubs** | **No B teams after U13** |
