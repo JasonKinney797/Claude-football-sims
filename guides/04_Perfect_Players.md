@@ -29,6 +29,8 @@
 | **Goalkeeper** | **A clean sheet every match.** Perfect positioning and organisation prevent the shots he couldn't reach. No deflections or own goals as recurring excuses |
 | **Coach** | Not a guarantee but a standard: **he never waits for half-time** (any change is made the instant it's needed, e.g. the 5th minute); he has perfect player vision, so he is also a perfect scout; **after every draw or defeat the model produces, check whether a perfect coach could have prevented it** and don't explain his limits by appealing to authority ("bigger clubs") |
 
+**National teams:** every guarantee also applies in national-team matches.
+
 **Reporting:** a perfect defender's file reports duels (dribblers tackled %, aerial duels won %, ground duels won %) and territory (interceptions, recoveries, clearances, blocks). A perfect midfielder without an attacking guarantee gets full midfield stats.
 
 ## 3. How the central midfielder's guarantee is modelled

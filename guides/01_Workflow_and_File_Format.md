@@ -20,7 +20,7 @@
 
 ### 1.2 Universes
 - **Every campaign is a separate universe.** No characters, events or history carry over between campaigns. Reusing real clubs is fine; reusing invented people is not.
-- Each campaign states at the top which structure files apply (e.g. *"RBVA universe + youth structure v1.6 + UEFA Framework v1.4 + Uplayer Development"*).
+- Each campaign states at the top which structure files apply (e.g. *"RBVA universe + youth structure v1.7 + UEFA Framework v1.5 + Uplayer Development"*).
 
 ---
 

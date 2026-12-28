@@ -1,5 +1,5 @@
 # RBVA Universe · Merged Annex v1.2
-### How the RBVA Rulebook fits the Voetbal Vlaanderen Youth Rulebook v1.6 and the UEFA Youth Framework v1.4, and the models used to simulate it
+### How the RBVA Rulebook fits the Voetbal Vlaanderen Youth Rulebook v1.7 and the UEFA Youth Framework v1.5, and the models used to simulate it
 
 *v1.2 adds **II.2, the dead-week rule** (a split player RBVA doesn't use that week plays his club's league match) and **VI.3, the split-schedule match model** (single matches, cycle phases, matchday squads).*
 
@@ -15,7 +15,7 @@
 | **Registered club** (Art. 32) | Every RBVA player on a split schedule stays registered at a club, which plays him in its league, cup and European matches. **Belgian Elite, IP, Provinciaal and Gewestelijk tables carry on unchanged** |
 | **Europe** | RBVA players reach the Youth Champions, Europa and Conference Leagues **only through their registered club** |
 | **Uplayer** | **Development only.** No Competitive, Pro or Pro+ in RBVA universes. RBVA does the international matches |
-| **VV app** | **Shows club matches only.** RBVA matches, stats and minutes are not on a player's profile. RBVA's own streams (Art. 12) stay public |
+| **VV app** | **Shows club matches only.** RBVA matches, stats and minutes are not on a player's profile. RBVA's own streams (Art. 12) stay public. The app is live from **2026-27**, RBVA's launch season, so it can flag decisive matches from the start (§II.1) |
 | **International transfers** | **UEFA Framework rule: from age 13**, for every UEFA association (as RBVA Part XI). RBVA's fees (Arts. 38, 40, 41) apply on top |
 | **Opponents** | International only (Art. 9), **except the season opener** |
 
@@ -25,6 +25,7 @@
 
 | Fixture in an RBVA week | Who gets the player |
 |---|---|
+| **Youth national team** (national-team weeks, Youth EURO, Youth World Cup) | **The national team**, above RBVA and the club, in any week *(added after v1.2; Framework Art. 19.4)* |
 | **UEFA youth competition** (group phase, knockouts, final) | **The club** |
 | **Youth Beker**, every round | **The club** |
 | **League match, ordinary** | **RBVA** |

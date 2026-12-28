@@ -22,6 +22,7 @@
 | **Pro** (from U15) | A separate group, Competitive by nature: **12 Pro players + 6 Development-selected players per match**. Reviews in **November, January, March and May**; a place isn't guaranteed and players can move up or down. **At U18 Pro:** senior opposition (second divisions); Uplayer actively seeks professional trials and contracts for non-professional players and prepares them for Pro+ |
 | **Pro+** (from U19) | **For domestic professionals** (players under contract at Belgian clubs) who were in Pro. A Pro+ player can choose it without a Pro coach's recommendation. **Entry trial:** three sessions + one match as a substitute, then accepted or rejected (no monitoring option; he can try again later) |
 | **Release** | A player who has gone professional at a club **outside Belgium** and can't make training is released |
+| **National teams** | A player called up for a youth national team is released for it, above any Uplayer session or match (UEFA Framework Art. 19.4) |
 
 ## 3. Selection for Competitive
 

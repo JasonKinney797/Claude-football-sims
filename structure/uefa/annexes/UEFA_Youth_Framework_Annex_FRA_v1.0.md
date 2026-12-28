@@ -6,7 +6,7 @@
 | **Body** | **Fédération Française de Football (FFF)**, with its **13 metropolitan regional leagues**, their districts, and the overseas leagues |
 | **Band** | **A** (Framework Art. 6.1) |
 | **Professional divisions** | **Ligue 1 and Ligue 2** (Framework Art. 4.1). National and below are not professional |
-| **Model** | Annex BEL v1.6. Everything this annex doesn't change follows Annex BEL, then the Framework, then existing FFF rules (Framework Art. 8.3) |
+| **Model** | Annex BEL v1.7. Everything this annex doesn't change follows Annex BEL, then the Framework, then existing FFF rules (Framework Art. 8.3) |
 
 ---
 
@@ -29,7 +29,7 @@ U13 also plays 8v8 in Europe (Framework Art. 16.1).
 2. From U9: win 3, draw 1, loss 0; tiebreakers as Annex BEL.
 
 ### Article 1.4: Playing time
-From U6 to U13, every player on the match sheet plays at least half of the match (Annex BEL Art. 4.13.2).
+From U6 to U13, every player on the match sheet plays at least half of the match (Annex BEL Art. 4.13.2), in **domestic football only**.
 
 ---
 

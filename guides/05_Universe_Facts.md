@@ -15,7 +15,7 @@
 | ↳ **Elite tournaments** | **Every holiday season Ninove is invited to Elite-level tournaments in Flanders**, typically **2–3 a season**, with Elite academies (e.g. Club Brugge, Antwerp, Anderlecht, Gent) and the strongest IP clubs (e.g. KVK Tienen, Hoogstraten VV, FCV Dender). Real example: a spring tournament in Ghent with exactly that field. **In the scouting model these count as matches the Elite clubs saw from up close** |
 | ↳ **Feeder club** | **About 56 Ninove players who were at the club between U9 and U14 in 2016–2020 later played for an Elite-licensed academy** (counting every player who reached an Elite club at any point). Elite academies watch Ninove more than an average IP club, so **its IP teams are rebuilt every year** as their best players leave |
 | ↳ **Contact** | **A dedicated email team** answers enquiries as fast as possible and keeps in touch with families |
-| **The Voetbal Vlaanderen app** | In the VV Youth Rulebook v1.6, Chapter 12. Open to everyone. **Similar national youth-football apps exist in France, England, Spain and Germany** |
+| **The Voetbal Vlaanderen app** | In the VV Youth Rulebook v1.7, Chapter 12. Open to everyone. **Live from 2026-27**, cameras at Elite grounds first and at IP grounds from 2027-28. **Similar apps in England (2027-28), France, Spain and Germany (2029-30)** go live with their own structures and add cameras in the same two steps (UEFA Framework Art. 5.5) |
 
 ## 2. Europe (UEFA Youth Framework universes)
 
@@ -23,6 +23,7 @@
 |---|---|
 | **Streaming** | UEFA youth competitions are streamed from the knockout stages onward |
 | **UEFA Elite Summer** | A **pre-season tournament for U14–U19 in Los Angeles every year**. Entry: the **top three of every association's highest-level table** (e.g. Spain: the top three of Elite 1). **UEFA covers any non-professional team** |
+| **Youth national teams** | U13–U19, **boys**. **Youth EURO** every two years from 2031, **Youth World Cup** every three years from 2032 (UEFA Framework, Part Three). **New campaigns only** |
 | **Fouling** | No special rule against persistent fouling of one player: as in senior football |
 
 ## 3. Basketball
