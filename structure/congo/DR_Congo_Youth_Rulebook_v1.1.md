@@ -639,7 +639,7 @@ A diamond town on the Kasaï river, close to Angola. No club from here is widely
 
 **AS Tshikapa Sport.** The town's first club, set up at the diamond company's camp. For thirty years its players were also its employees. When the company left, the town kept the stand, the roller and the name. It still sees itself as Tshikapa's official team, and the others disagree.
 
-**CS Bulobo.** Bulobo is bravery. The first captain named it so after losing 7–0 and asking for another match the next day. They lost that one 2–0. The club celebrates it every year with a friendly against the same opponent, FC Kasaï Star.
+**CS Bulobo.** Bulobo is bravery. The first captain named it so after losing 7–0 and asking for another match the next day. They lost that one 2–0. The club celebrates it every year with a friendly against the same opponent, AS Tshikapa Sport.
 
 **FC Kasaï Star.** Boatmen from the crossing founded it. The team photo is still taken on a ferry every year. In 1999 the boat got stuck and the photo shows them pushing. Good on wet pitches, and a real rival for AS Tshikapa Sport.
 
