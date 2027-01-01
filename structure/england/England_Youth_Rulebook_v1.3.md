@@ -2,13 +2,19 @@
 
 | | |
 |---|---|
-| **Version** | **1.2** (approved 31 December 2026). Replaces v1.0 and **Annex ENG v1.1** inside the UEFA Youth Framework v1.5 |
+| **Version** | **1.3** (approved 1 January 2027). Replaces v1.0, **Annex ENG v1.1** and v1.2 inside the UEFA Youth Framework v1.5 |
 | **UEFA band** | **A**. Elite 1 = Academy League 1, Elite 2 = Academy League 2, reached **by promotion** (Art. 5.6), not by the licence |
 | **Scope** | All boys' youth league football in England from **U12 to U18**: the grassroots pyramid, the new Academy Leagues and the age-group FA Youth Cups |
 | **Replaces** | The patchwork of independent grassroots youth leagues (U12–U18) and the **EPPP Categories 1–4** |
 | **Unchanged** | U21 football (Premier League 2 and the U21 Professional Development League); U7–U11 football (no published results or tables, FA rule since 2012) |
 
 ---
+
+## What changed from v1.2
+
+| | v1.2 | v1.3 | Article |
+|---|---|---|---|
+| **A player who moves again quickly** | The next club paid only for the seasons he played at his last club, often far less than that club had just paid for him | **Within 24 months, the next club pays at least what the last club paid** | 6.3.7 |
 
 ## What changed from v1.1
 
@@ -236,6 +242,7 @@ From **U15**, **no distance limit** applies.
 4. **No detours:** the amount is still owed when the player was without a club, or registered at another club, for less than **12 months** before the move.
 5. **The player is always free to go.** A club cannot block a move or ask the player or his family for money.
 6. Moves between two grassroots teams stay **free**.
+7. **The 24-month rule:** when a player moves again **within 24 months** of a move for which his last club paid compensation, the new club pays that club **at least the total it paid for him**, or the amount from the table for the seasons he played there if that is higher. Only amounts due under this Article count, so clubs cannot raise the sum by agreement. It covers the last paid move only. Points 4 and 5 apply here too: a break or a stop at another club changes nothing within the 24 months, and the player stays free to go.
 
 ### Article 6.4: Registration age
 Licensed academies may register players **from U9**. U9–U11 play no leagues (Art. 6.5).
@@ -431,4 +438,4 @@ Areas are built from whole local authorities (Art. 2.2).
 
 ---
 
-*Version 1.2 opens the top of the pyramid. The licence without a league place, the 3 places, the relegation of licensed clubs and the open FA Youth Cup are part of it, as are the play-off format, the entry standard, the panel, the compensation details, the cup's qualifying format and AL1 with 16 teams. Version 1.0 was based on your decisions: standings from U12, promotion and relegation, the 9 regions with the Regional Premier as the top grassroots level, two academy tiers replacing EPPP Categories 1–4, one team per age group for licensed clubs, U21 unchanged, the 90-minute rule up to U14 and free recruitment from U15, and the FA Youth Cup from U13 with entry from the lowest level up. Region and local-authority names are real; the halves, areas, compensation amounts and dates were set for this rulebook.*
+*Version 1.3 adds the 24-month rule (Art. 6.3.7). Version 1.2 opened the top of the pyramid. The licence without a league place, the 3 places, the relegation of licensed clubs and the open FA Youth Cup are part of it, as are the play-off format, the entry standard, the panel, the compensation details, the cup's qualifying format and AL1 with 16 teams. Version 1.0 was based on your decisions: standings from U12, promotion and relegation, the 9 regions with the Regional Premier as the top grassroots level, two academy tiers replacing EPPP Categories 1–4, one team per age group for licensed clubs, U21 unchanged, the 90-minute rule up to U14 and free recruitment from U15, and the FA Youth Cup from U13 with entry from the lowest level up. Region and local-authority names are real; the halves, areas, compensation amounts and dates were set for this rulebook.*
